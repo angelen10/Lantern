@@ -1,0 +1,1 @@
+分别提供 Apple Silicon（arm64）与 Intel（x64）安装包；同步生成对应下载链接、文件大小和 SHA-256；使用默认 GitHub Raw 更新源，支持自定义更新地址。

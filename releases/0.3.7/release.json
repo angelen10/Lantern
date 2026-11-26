@@ -1,0 +1,17 @@
+{
+  "version": "0.3.7",
+  "build": 10,
+  "notes": "Lantern 0.3.7（Build 10）\n\n- 恢复手动检查更新的结果弹窗：从菜单或 Settings → App 检查，当前已是最新版本时也会提示；后台自动检查不弹出无更新提示。\n- 更新清单地址栏显示当前完整 URL，支持选中复制，并保留弹窗编辑入口。\n- 会话顶部的接管状态提示新增关闭按钮，本次会话关闭后不再显示，不改变键鼠控制模式。指针已锁定时，请先按提示中的释放快捷键再关闭。\n- 自定义工具栏默认启用全部适用项目。保留已有自定义配置，可通过“恢复默认”应用新默认值；不可用项目仍按会话能力隐藏，空间不足时进入更多菜单。\n\n包含 0.3.6 的页面精简、About 产品介绍和英文、简体及繁体中文支持。\n最低系统：macOS 14.0。提供 arm64（Apple Silicon）和 x64（Intel）独立安装包。\n真实双机指针锁定交互、性能与睡眠恢复仍需设备测试。\n",
+  "page": "https://github.com/angelen10/Lantern/tree/main/releases/0.3.7",
+  "minimumSystemVersion": "14.0",
+  "arm64": {
+    "url": "https://raw.githubusercontent.com/angelen10/Lantern/refs/heads/main/releases/0.3.7/Lantern-0.3.7-macOS-arm64.zip",
+    "size": 13265785,
+    "sha256": "1557b48964a50f37e9ffa29c4b4e8bd2c95f8ba7332def17e921f7d8a2ca4e3c"
+  },
+  "x64": {
+    "url": "https://raw.githubusercontent.com/angelen10/Lantern/refs/heads/main/releases/0.3.7/Lantern-0.3.7-macOS-x64.zip",
+    "size": 13746530,
+    "sha256": "0a79ae096907461ec762687368ac1e6df398ae51c271146b917233cee4a2e00b"
+  }
+}

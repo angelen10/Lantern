@@ -1,0 +1,1 @@
+f22f3aea7b8092aec3fc9d19af7f683ae1cbaf565e87fc4d21bf7a745e45d9b5  Lantern-0.1.0-macOS-arm64.zip

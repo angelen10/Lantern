@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>Lantern v0.3.5 Release</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #24292f; }
+    h1 { border-bottom: 1px solid #d0d7de; padding-bottom: 8px; }
+    .badge { display: inline-block; padding: 2px 8px; font-size: 12px; font-weight: 600; border-radius: 12px; background: #afb8c133; }
+    .card { border: 1px solid #d0d7de; border-radius: 6px; padding: 16px; margin: 16px 0; background: #f6f8fa; }
+    a.button { display: inline-block; background: #0969da; color: #fff; text-decoration: none; padding: 8px 16px; border-radius: 6px; font-weight: 500; }
+    a.button:hover { background: #0856b3; }
+    code { background: #afb8c133; padding: 2px 6px; border-radius: 4px; font-size: 85%; }
+  </style>
+</head>
+<body>
+  <h1>Lantern v0.3.5 <span class="badge">Build 8</span></h1>
+  <p><strong>发布日志：</strong>Lantern 0.3.5（Build 8）测试版<br><br>- 连接恢复：短暂网络中断后自动重试，支持取消；控制端睡眠唤醒后恢复先前活跃会话，主动断开后不再自动连接。<br>- 失败诊断：提供认证、权限、会话占用、网络不可达及高性能不可用等处理建议，不将无法确定的原因当作确诊。<br>- 更新体验：下载进度与取消、上次安装结果和日志入口，以及将已记录的旧版本备份移入废纸篓。<br>- 标准屏幕共享新增清晰优先、均衡、节省带宽预设；高性能模式继续使用原有网络配置。<br>- 多屏操作：显示分辨率、主屏与虚拟屏标识，支持前后切换及失效显示器选择回退。<br>- 编辑菜单新增剪贴板与文件传输面板，显示状态、字节进度并支持取消文件传输；打开面板时暂停指针接管。<br>- 持续显示键鼠接管状态与当前配置的释放快捷键。<br>- 新增菜单栏快捷连接和常用设备，以及不含地址、账号、剪贴板和原始日志的诊断 JSON 导出。<br><br>最低系统：macOS 14.0。提供 arm64（Apple Silicon）和 x64（Intel）独立安装包。<br>本机双架构构建、功能回归及隔离更新替换/回滚/重启测试通过；真实双机画质、大文件传输、多屏热插拔及睡眠恢复仍需测试，不保证实际帧率或恢复时间。</p>
+  <p><strong>最低系统要求：</strong>macOS 14.0+</p>
+  <div class="card">
+    <h3>Apple Silicon (arm64) ZIP</h3>
+    <p>文件：<code>Lantern-0.3.5-macOS-arm64.zip</code> (12.6 MB)</p>
+    <p>SHA-256: <code>a6fd2a66dac8f35fc72df23ca5e87efea236259310628224de73ebfec5dd55d8</code></p>
+    <p><a class="button" href="Lantern-0.3.5-macOS-arm64.zip">下载 ZIP 安装包</a></p>
+  </div>
+  <div class="card">
+    <h3>Intel (x64) ZIP</h3>
+    <p>文件：<code>Lantern-0.3.5-macOS-x64.zip</code> (13.1 MB)</p>
+    <p>SHA-256: <code>45cb1670e4b2b2d47e8b8051d8df65f7eef38411a8de148506c7024a32c8af18</code></p>
+    <p><a class="button" href="Lantern-0.3.5-macOS-x64.zip">下载 ZIP 安装包</a></p>
+  </div>
+</body>
+</html>

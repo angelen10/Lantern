@@ -1,0 +1,17 @@
+{
+  "version": "0.3.3",
+  "build": 6,
+  "notes": "修复点击立即更新并重启后，更新弹窗阻止 App 退出、导致安装等待超时的问题；增加安装阶段日志。\n",
+  "page": "https://github.com/angelen10/Lantern/tree/main/releases/0.3.3",
+  "minimumSystemVersion": "14.0",
+  "arm64": {
+    "url": "https://raw.githubusercontent.com/angelen10/Lantern/refs/heads/main/releases/0.3.3/Lantern-0.3.3-macOS-arm64.zip",
+    "size": 13050231,
+    "sha256": "803e969148032df708757eb57504816a143bcd5e09454ea4594f2657b0ca73e9"
+  },
+  "x64": {
+    "url": "https://raw.githubusercontent.com/angelen10/Lantern/refs/heads/main/releases/0.3.3/Lantern-0.3.3-macOS-x64.zip",
+    "size": 13532993,
+    "sha256": "fe781c342301b165ccfd63b3b8cd359bf6cd46abbc18265d5eda852531041270"
+  }
+}

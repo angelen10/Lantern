@@ -1,0 +1,12 @@
+{
+  "version": "0.1.0",
+  "build": 1,
+  "notes": "Lantern 初始发布版本。",
+  "minimumSystemVersion": "14.0",
+  "page": "https://github.com/angelen10/Lantern/tree/main/releases/0.1.0",
+  "arm64": {
+    "url": "https://raw.githubusercontent.com/angelen10/Lantern/refs/heads/main/releases/0.1.0/Lantern-0.1.0-macOS-arm64.zip",
+    "size": 13031758,
+    "sha256": "f22f3aea7b8092aec3fc9d19af7f683ae1cbaf565e87fc4d21bf7a745e45d9b5"
+  }
+}

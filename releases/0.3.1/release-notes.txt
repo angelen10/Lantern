@@ -1,0 +1,1 @@
+默认使用 Lantern Raw GitHub 更新清单；兼容仓库 arm64/x64 格式及可选 size；保留自定义地址并增加恢复默认。

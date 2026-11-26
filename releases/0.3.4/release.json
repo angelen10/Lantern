@@ -1,0 +1,17 @@
+{
+  "version": "0.3.4",
+  "build": 7,
+  "notes": "Settings → App 的更新区域新增当前版本号与 Build 显示，版本信息直接读取应用安装包，方便确认升级结果。\n",
+  "page": "https://github.com/angelen10/Lantern/tree/main/releases/0.3.4",
+  "minimumSystemVersion": "14.0",
+  "arm64": {
+    "url": "https://raw.githubusercontent.com/angelen10/Lantern/refs/heads/main/releases/0.3.4/Lantern-0.3.4-macOS-arm64.zip",
+    "size": 13053477,
+    "sha256": "62ec06c6789a578055908579bb787964a475e0575d85dd6fa9ae3623ab7f08fb"
+  },
+  "x64": {
+    "url": "https://raw.githubusercontent.com/angelen10/Lantern/refs/heads/main/releases/0.3.4/Lantern-0.3.4-macOS-x64.zip",
+    "size": 13536913,
+    "sha256": "2025fb93bf10e189341f651740f0098dc46e607149bc509273ed97a87d03f7af"
+  }
+}

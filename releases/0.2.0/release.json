@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "build": 2,
+  "notes": "新增私有 GitHub 版本检查、钥匙串令牌配置、更新提示与跳过、下载校验并打开系统安装器。",
+  "minimumSystemVersion": "14.0",
+  "page": "https://github.com/angelen10/Lantern/tree/main/releases/0.2.0",
+  "arm64": {
+    "url": "https://raw.githubusercontent.com/angelen10/Lantern/refs/heads/main/releases/0.2.0/Lantern-0.2.0-macOS-arm64.zip",
+    "size": 13031079,
+    "sha256": "74dd043a0c488609a038db7e1b87c6f4635ee5fb3a700b7d494d7d96ada0e440"
+  }
+}

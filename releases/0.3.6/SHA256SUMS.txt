@@ -1,0 +1,2 @@
+1b33ea6738cf6cb05afe7ebc1d57ff28971a19a909ce1244629304a5f0c8fa8d  Lantern-0.3.6-macOS-arm64.zip
+5f73a282bd3f77f23bede8fcba6c26afc2f87a0f631d48c952a6a39475b5046d  Lantern-0.3.6-macOS-x64.zip

@@ -1,0 +1,2 @@
+74dd043a0c488609a038db7e1b87c6f4635ee5fb3a700b7d494d7d96ada0e440  Lantern-0.2.0-macOS-arm64.zip
+7a24a267a362307ddced58acf0c9c1a9c1b62e2dd0dfc7c0f37e76021c6a927b  Lantern-0.2.0-universal.pkg

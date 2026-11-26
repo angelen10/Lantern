@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>Lantern v0.3.8 Release</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #24292f; }
+    h1 { border-bottom: 1px solid #d0d7de; padding-bottom: 8px; }
+    .badge { display: inline-block; padding: 2px 8px; font-size: 12px; font-weight: 600; border-radius: 12px; background: #afb8c133; }
+    .card { border: 1px solid #d0d7de; border-radius: 6px; padding: 16px; margin: 16px 0; background: #f6f8fa; }
+    a.button { display: inline-block; background: #0969da; color: #fff; text-decoration: none; padding: 8px 16px; border-radius: 6px; font-weight: 500; }
+    a.button:hover { background: #0856b3; }
+    code { background: #afb8c133; padding: 2px 6px; border-radius: 4px; font-size: 85%; }
+  </style>
+</head>
+<body>
+  <h1>Lantern v0.3.8 <span class="badge">Build 11</span></h1>
+  <p><strong>发布日志：</strong>Lantern 0.3.8（Build 11）<br><br>- 手动检查更新获得结果后，即使当前已是最新版本，也会弹窗提示；菜单和 Settings → App 两个入口行为一致。<br>- 更新清单地址栏显示完整 URL，支持选中复制，并保留弹窗编辑、保存与恢复默认地址。<br>- 接管状态与退出快捷键提示增加关闭按钮，可在当前会话中隐藏提示；指针锁定时请先使用退出快捷键释放。<br>- 自定义工具栏默认显示全部适用项目；保留已有自定义配置，可通过“恢复默认”应用新默认值。<br>- 记住的密码改用 AES-256-GCM 本地加密，随机密钥与连接数据库分开存储。新格式连接不访问钥匙串。<br>- 旧密码按需静默迁移，连接时不弹系统钥匙串授权；无法静默读取时保留原记录并提示重新输入保存。迁移失败不覆盖旧凭据，旧钥匙串项保留供回退。<br><br>包含此前 Settings 页面精简、About 产品介绍和英文、简体及繁体中文支持。<br>备份或跨电脑迁移时，需同时保存 Application Support/Lantern 下的数据库和 Secrets/password.key。旧版不能直接读取新密码格式，回退需使用迁移前备份。<br>最低系统：macOS 14.0。提供 arm64（Apple Silicon）和 x64（Intel）独立安装包。<br>已通过密码加密、迁移、事务回滚回归与双架构构建；真实双机连接及旧钥匙串权限变化场景仍需设备测试。</p>
+  <p><strong>最低系统要求：</strong>macOS 14.0+</p>
+  <div class="card">
+    <h3>Apple Silicon (arm64) ZIP</h3>
+    <p>文件：<code>Lantern-0.3.8-macOS-arm64.zip</code> (12.7 MB)</p>
+    <p>SHA-256: <code>08ebba334cf4d2ee6906f72eeaa448763dfad74c3bfb872136919692179ed25c</code></p>
+    <p><a class="button" href="Lantern-0.3.8-macOS-arm64.zip">下载 ZIP 安装包</a></p>
+  </div>
+  <div class="card">
+    <h3>Intel (x64) ZIP</h3>
+    <p>文件：<code>Lantern-0.3.8-macOS-x64.zip</code> (13.2 MB)</p>
+    <p>SHA-256: <code>6e64bf92db692acb8029ccb8dcc6cafb05b730e52f9fcadb65264af7a246b2a9</code></p>
+    <p><a class="button" href="Lantern-0.3.8-macOS-x64.zip">下载 ZIP 安装包</a></p>
+  </div>
+</body>
+</html>

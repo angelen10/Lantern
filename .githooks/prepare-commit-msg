@@ -1,0 +1,5 @@
+#!/bin/sh
+# Repository policy: retain human author/committer and add the agreed Codex credit.
+set -eu
+git interpret-trailers --in-place --if-exists addIfDifferent --if-missing add \
+  --trailer 'Co-authored-by: Codex <noreply@openai.com>' "$1"

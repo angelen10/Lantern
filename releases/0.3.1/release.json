@@ -1,0 +1,17 @@
+{
+  "version": "0.3.1",
+  "build": 4,
+  "notes": "默认使用 Lantern Raw GitHub 更新清单；兼容仓库 arm64/x64 格式及可选 size；保留自定义地址并增加恢复默认。\n",
+  "page": "https://github.com/angelen10/Lantern/tree/main/releases/0.3.1",
+  "minimumSystemVersion": "14.0",
+  "arm64": {
+    "url": "https://raw.githubusercontent.com/angelen10/Lantern/refs/heads/main/releases/0.3.1/Lantern-0.3.1-macOS-arm64.zip",
+    "size": 13046075,
+    "sha256": "e762fa63e9d21e221c42f8655d825d83a2917aa04bd91d4baa4847ce94740994"
+  },
+  "x64": {
+    "url": "https://raw.githubusercontent.com/angelen10/Lantern/refs/heads/main/releases/0.3.1/Lantern-0.3.1-macOS-x64.zip",
+    "size": 13528994,
+    "sha256": "e2f72d9de90d6a0ea8b9fbea1581c1743b3c032e4f6a665cfb587e0ad424f45d"
+  }
+}
