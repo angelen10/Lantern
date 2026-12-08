@@ -1,0 +1,2 @@
+724ecc164792d1f20fc3b5c88f9c00ecf0d1f0ecbf6f9269e3c44be034246125  Lantern-0.3.9-macOS-arm64.zip
+3d9faf1b91c387d83095dcf12fe74393b2ab8c3f7b4d5b88c8d9e6916192213e  Lantern-0.3.9-macOS-x64.zip

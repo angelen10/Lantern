@@ -2,12 +2,13 @@
 
 Lantern macOS 客户端应用发布与更新清单分发仓库。
 
-最新版本：**0.3.8（Build 11）**
+最新版本：**0.3.9（Build 12）**
 
 [最新更新清单](latest.json) · [版本首页](index.html)
 
 ## 历史版本
 
+- [0.3.9（Build 12）](releases/0.3.9/)
 - [0.3.8（Build 11）](releases/0.3.8/)
 - [0.3.7（Build 10）](releases/0.3.7/)
 - [0.3.6（Build 9）](releases/0.3.6/)

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>Lantern v0.3.9 Release</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #24292f; }
+    h1 { border-bottom: 1px solid #d0d7de; padding-bottom: 8px; }
+    .badge { display: inline-block; padding: 2px 8px; font-size: 12px; font-weight: 600; border-radius: 12px; background: #afb8c133; }
+    .card { border: 1px solid #d0d7de; border-radius: 6px; padding: 16px; margin: 16px 0; background: #f6f8fa; }
+    a.button { display: inline-block; background: #0969da; color: #fff; text-decoration: none; padding: 8px 16px; border-radius: 6px; font-weight: 500; }
+    a.button:hover { background: #0856b3; }
+    code { background: #afb8c133; padding: 2px 6px; border-radius: 4px; font-size: 85%; }
+  </style>
+</head>
+<body>
+  <h1>Lantern v0.3.9 <span class="badge">Build 12</span></h1>
+  <p><strong>发布日志：</strong># Lantern 0.3.9<br><br>Lantern 0.3.9（Build 12）<br><br>- 连接时分别提示正在连接、正在验证身份和正在等待远程画面。等待期间可以取消当前连接。<br>- TCP 已建立后，VNC 问候等待超过 12 秒会结束连接并显示握手超时，避免一直停在连接界面。<br>- macOS 控制端可以通过系统终端使用 SSH 检查远端 Mac。连续三次本机 VNC 检查失败后才提供重启授权，授权后仍会复查。服务恢复后自动重连。被控端需要启用系统「远程登录」。<br>- 高性能通道返回忙时会保留原始错误，并提示无法确认占用者。<br>- 本次连接与 SSH 恢复提示支持英文、简体中文和繁体中文。<br><br>最低系统：macOS 14.0。提供 arm64（Apple Silicon）和 x64（Intel）独立安装包。</p>
+  <p><strong>最低系统要求：</strong>macOS 14.0+</p>
+  <div class="card">
+    <h3>Apple Silicon (arm64) ZIP</h3>
+    <p>文件：<code>Lantern-0.3.9-macOS-arm64.zip</code> (12.8 MB)</p>
+    <p>SHA-256: <code>724ecc164792d1f20fc3b5c88f9c00ecf0d1f0ecbf6f9269e3c44be034246125</code></p>
+    <p><a class="button" href="Lantern-0.3.9-macOS-arm64.zip">下载 ZIP 安装包</a></p>
+  </div>
+  <div class="card">
+    <h3>Intel (x64) ZIP</h3>
+    <p>文件：<code>Lantern-0.3.9-macOS-x64.zip</code> (13.5 MB)</p>
+    <p>SHA-256: <code>3d9faf1b91c387d83095dcf12fe74393b2ab8c3f7b4d5b88c8d9e6916192213e</code></p>
+    <p><a class="button" href="Lantern-0.3.9-macOS-x64.zip">下载 ZIP 安装包</a></p>
+  </div>
+</body>
+</html>

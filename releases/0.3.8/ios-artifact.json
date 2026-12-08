@@ -1,0 +1,11 @@
+{
+  "version": "0.3.8",
+  "build": 11,
+  "platform": "iOS",
+  "architecture": "arm64",
+  "signed": false,
+  "minimumSystemVersion": "15.0",
+  "file": "Lantern-0.3.8-iOS-unsigned.ipa",
+  "size": 10656136,
+  "sha256": "58951861dfd025f76f984f022b779036bbe9143f0d7f055f02d91c61ab41a957"
+}
